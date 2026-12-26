@@ -1,4 +1,4 @@
-<img width="783" height="715" alt="image" src="https://github.com/user-attachments/assets/f3aa03dd-86a0-4600-bfd2-807114068557" />
+
 <!-- ============================================== -->
 <!--        TESSPITCH // HACKER TERMINAL v1.0       -->
 <!-- ============================================== -->
