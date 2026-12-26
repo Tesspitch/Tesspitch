@@ -1,4 +1,4 @@
-
+<img width="783" height="715" alt="image" src="https://github.com/user-attachments/assets/f3aa03dd-86a0-4600-bfd2-807114068557" />
 <!-- ============================================== -->
 <!--        TESSPITCH // HACKER TERMINAL v1.0       -->
 <!-- ============================================== -->
@@ -148,6 +148,11 @@ Educational application developed for nursing students to review fundamental kno
 
   <img src="https://streak-stats.demolab.com?user=Tesspitch&hide_border=true&background=0D1117&ring=00FF41&fire=39D353&currStreakLabel=00FF41&sideLabels=39D353&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
+</div>
+
+## `> ./snake.sh` — Contribution Snake
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tesspitch/Tesspitch/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </div>
 
 ## `> cat contacts.txt` — Connect With Me
